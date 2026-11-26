@@ -5,6 +5,7 @@ import type { Metadata } from "next";
 import { collections } from "@/content/collections";
 import type { Post } from "@/content/journal";
 import { allPhotosOf, type Product } from "@/content/products";
+import { embedUrl, instagramUrl, posterOf, videoPath, type Video } from "@/content/videos";
 import { images, lettermail, shippingOptions, shop } from "@/content/site";
 
 /** The live address. `SITE_URL` on the host overrides it (e.g. for a preview deploy). */
@@ -287,5 +288,49 @@ export function faqJsonLd(faqs: { q: string; a: string }[]) {
       name: f.q,
       acceptedAnswer: { "@type": "Answer", text: f.a },
     })),
+  };
+}
+
+/** The "paint with me" page: a list of the videos, each pointing at its own page. */
+export function videoListJsonLd(name: string, path: string, list: Video[]) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "CollectionPage",
+    name,
+    url: absoluteUrl(path),
+    isPartOf: { "@id": ids.website },
+    mainEntity: {
+      "@type": "ItemList",
+      numberOfItems: list.length,
+      itemListElement: list.map((v, i) => ({
+        "@type": "ListItem",
+        position: i + 1,
+        url: absoluteUrl(videoPath(v)),
+        name: v.title,
+      })),
+    },
+  };
+}
+
+/** One video, on its own page, so search engines can show it with its still and length. */
+export function videoJsonLd(video: Video) {
+  const url = absoluteUrl(videoPath(video));
+  return {
+    "@context": "https://schema.org",
+    "@type": "VideoObject",
+    "@id": `${url}#video`,
+    name: video.title,
+    description: video.description,
+    thumbnailUrl: absoluteUrl(posterOf(video)),
+    uploadDate: video.date,
+    duration: `PT${video.seconds}S`,
+    embedUrl: embedUrl(video),
+    url,
+    sameAs: instagramUrl(video),
+    inLanguage: "en-CA",
+    isFamilyFriendly: true,
+    creator: { "@id": ids.artist },
+    publisher: { "@id": ids.store },
+    isPartOf: { "@id": ids.website },
   };
 }

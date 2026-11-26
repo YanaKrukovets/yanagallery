@@ -42,6 +42,7 @@ export function Footer() {
           <FooterColumn title="Shop">
             <li><Link href="/products" className={linkClass}>All work</Link></li>
             <li><Link href="/gifts" className={linkClass}>Gifts</Link></li>
+            <li><Link href="/paint-with-me" className={linkClass}>Paint with me</Link></li>
             {newArrivals.length > 0 && (
               <li><Link href="/#new-arrivals" className={linkClass}>New arrivals</Link></li>
             )}

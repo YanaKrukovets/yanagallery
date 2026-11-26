@@ -1,6 +1,7 @@
 // Blog posts, newest first. Each post's text lives in its own file in content/posts/.
 
 import type { ComponentType } from "react";
+import ChristmasEventsOttawa2026 from "@/content/posts/christmas-events-ottawa-2026";
 import OnlineChristmasMarketOpen from "@/content/posts/online-christmas-market-open";
 import HandPaintedChristmasCardsOttawa from "@/content/posts/hand-painted-christmas-cards-ottawa";
 import ArtTherapyOttawa2026 from "@/content/posts/art-therapy-ottawa-2026";
@@ -38,6 +39,22 @@ export type Post = {
 };
 
 export const posts: Post[] = [
+  {
+    slug: "christmas-events-ottawa-2026",
+    title: "Christmas events in Ottawa 2026: lights, skating, Santa and more",
+    description:
+      "What else to do in Ottawa this December besides the markets: the lights on Parliament Hill, Magic of Lights, Alight at Night, the Orléans Santa parade, free skating and a few Christmas shows, with dates.",
+    date: "2026-11-26",
+    minutes: 5,
+    image: {
+      src: "/images/blog/christmas-events-ottawa-2026.jpg",
+      share: "/images/blog/christmas-events-ottawa-2026-share.jpg",
+      alt: "A Christmas market at night in light snow: a tall Christmas tree covered in gold lights and red ornaments in a cobblestone square, wooden stalls with glowing garlands, a carousel, and people in winter coats under a starry sky with a crescent moon",
+    },
+    featured: ["festive-christmas-trees-card", "winter-forest-christmas-card", "blue-winter-dreams-magnet", "twilight-tree"],
+    mentions: ["snowy-christmas-night-card", "christmas-cardinal-card", "snowy-winter-cottage-card"],
+    Body: ChristmasEventsOttawa2026,
+  },
   {
     slug: "online-christmas-market-open",
     title: "My online Christmas market is open",

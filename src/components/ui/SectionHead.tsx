@@ -1,4 +1,5 @@
 import Link from "next/link";
+import type { ReactNode } from "react";
 import type { NavLink } from "@/content/site";
 import { Reveal } from "@/components/motion/Reveal";
 import { RollText } from "@/components/motion/RollText";
@@ -12,10 +13,12 @@ type SectionHeadProps = {
   link?: NavLink;
   /** Let the title run the full width of the page. The intro stays at a comfortable reading width. */
   wide?: boolean;
+  /** Something else to show on the right, such as a button. Sits under the intro on phones. */
+  aside?: ReactNode;
 };
 
 /** Standard section heading: animated title, optional intro line, optional "view all" link. */
-export function SectionHead({ title, as = "h2", intro, link, wide = false }: SectionHeadProps) {
+export function SectionHead({ title, as = "h2", intro, link, wide = false, aside }: SectionHeadProps) {
   return (
     <div className="mb-12 flex flex-col gap-6 md:mb-16 md:flex-row md:items-end md:justify-between">
       <div className={wide ? "flex-1" : "max-w-2xl"}>
@@ -26,6 +29,11 @@ export function SectionHead({ title, as = "h2", intro, link, wide = false }: Sec
           </Reveal>
         )}
       </div>
+      {aside && (
+        <Reveal delay={0.3} className="shrink-0">
+          {aside}
+        </Reveal>
+      )}
       {link && (
         <Reveal delay={0.3}>
           <Link href={link.href} className="group inline-flex items-center gap-3 text-xs uppercase tracking-[0.2em]">

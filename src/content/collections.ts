@@ -24,7 +24,7 @@ export const collections: Collection[] = [
     slug: "christmas",
     title: "Christmas",
     seoTitle: "Hand-Painted Christmas Cards, Ottawa",
-    blurb: "Watercolour Christmas cards and postcards — snowy forests, gnomes, penguins and painted trees.",
+    blurb: "Watercolour Christmas cards, postcards and hand-painted coasters — snowy forests, gnomes, penguins and painted trees.",
     image: "/images/collections/christmas.jpg",
     onHome: true,
     showDesigns: true,

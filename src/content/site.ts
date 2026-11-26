@@ -7,6 +7,7 @@ export const shop = {
   tagline: "Ottawa artist · Handmade art & gifts",
   email: "krukovets.yana@gmail.com",
   instagram: "https://www.instagram.com/sunny_art87/",
+  instagramHandle: "sunny_art87",
 };
 
 /**
@@ -95,6 +96,7 @@ export const navLinks: NavLink[] = [
   { href: "/products", label: "Products" },
   { href: "/gifts", label: "Gifts" },
   { href: "/collections", label: "Collections" },
+  { href: "/paint-with-me", label: "Paint with me" },
   { href: "/blog", label: "Blog" },
   { href: "/#contact", label: "Contact" },
 ];

@@ -5,6 +5,7 @@
 import { collections } from "@/content/collections";
 import { faqs } from "@/content/faqs";
 import { posts } from "@/content/journal";
+import { sortedVideos, videoPath } from "@/content/videos";
 import { products, type Product } from "@/content/products";
 import { lettermail, onlinePayments, shippingOptions, shop } from "@/content/site";
 import { withSales } from "@/features/cart/sales";
@@ -61,9 +62,14 @@ ${faqs.map((f) => `### ${f.q}\n\n${f.a}`).join("\n\n")}
 
 ${posts.map((p) => `- [${p.title}](${absoluteUrl(`/blog/${p.slug}`)}): ${p.description}`).join("\n")}
 
+## Paint-with-me videos
+
+${sortedVideos.map((v) => `- [${v.title}](${absoluteUrl(videoPath(v))}): ${v.description}`).join("\n")}
+
 ## Pages
 
 - [All products](${absoluteUrl("/products")}): every piece in the shop
+- [Paint with me](${absoluteUrl("/paint-with-me")}): short video tutorials, mostly easy watercolour Christmas cards, crafts and painted magnets
 - [Handmade gifts from Ottawa](${absoluteUrl("/gifts")}): gift ideas by price and occasion, from $2 postcards to framed originals
 - [Terms of sale](${absoluteUrl("/terms")}): payment, shipping, returns, commissions and copyright
 - [Privacy policy](${absoluteUrl("/privacy")})

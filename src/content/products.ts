@@ -168,6 +168,96 @@ export const bestSellers: Product[] = [
 // Only the first 4 are shown on the home page, so put the newest at the top.
 export const newArrivals: Product[] = [
   {
+    slug: "christmas-tree-coaster",
+    collection: "christmas",
+    title: "Christmas Tree Coaster",
+    medium: "Hand-painted acrylic coaster with epoxy resin",
+    price: 10,
+    image: "/images/products/christmas-tree-coaster/sunset-lights.jpg",
+    badge: "New",
+    designs: [
+      // Each design's table shot is styled with a mug of coffee, pine branches and pine cones.
+      {
+        id: "sunset-lights",
+        name: "Sunset Lights",
+        image: "/images/products/christmas-tree-coaster/sunset-lights.jpg",
+        gallery: [
+          "/images/products/christmas-tree-coaster/sunset-lights-table.jpg",
+          "/images/products/christmas-tree-coaster/sunset-lights-mug.jpg",
+        ],
+      },
+      {
+        id: "coral-lights",
+        name: "Coral Lights",
+        image: "/images/products/christmas-tree-coaster/coral-lights.jpg",
+        gallery: ["/images/products/christmas-tree-coaster/coral-lights-table.jpg"],
+      },
+      {
+        id: "peach-lights",
+        name: "Peach Lights",
+        image: "/images/products/christmas-tree-coaster/peach-lights.jpg",
+        gallery: ["/images/products/christmas-tree-coaster/peach-lights-table.jpg"],
+      },
+      {
+        id: "silver-gold",
+        name: "Silver & Gold",
+        image: "/images/products/christmas-tree-coaster/silver-gold.jpg",
+        gallery: ["/images/products/christmas-tree-coaster/silver-gold-table.jpg"],
+      },
+      {
+        id: "red-on-gold",
+        name: "Red on Gold",
+        image: "/images/products/christmas-tree-coaster/red-on-gold.jpg",
+        gallery: ["/images/products/christmas-tree-coaster/red-on-gold-table.jpg"],
+      },
+      {
+        id: "cherry-glow",
+        name: "Cherry Glow",
+        image: "/images/products/christmas-tree-coaster/cherry-glow.jpg",
+        gallery: ["/images/products/christmas-tree-coaster/cherry-glow-table.jpg"],
+      },
+    ],
+    alts: {
+      "/images/products/christmas-tree-coaster/sunset-lights.jpg":
+        "Round hand-painted coaster of green fir branches hung with glowing yellow lights against a warm orange sky, with a glossy resin finish, on a wooden table",
+      "/images/products/christmas-tree-coaster/sunset-lights-mug.jpg":
+        "The orange Christmas tree coaster on a wooden table, with a glass mug of coffee, a candle and pine decorations behind it",
+      "/images/products/christmas-tree-coaster/sunset-lights-table.jpg":
+        "Top view of the orange Christmas tree coaster with glowing yellow lights on a round wooden table, next to a mug of coffee, pine branches and pine cones on a linen cloth",
+      "/images/products/christmas-tree-coaster/coral-lights-table.jpg":
+        "Top view of the coral pink Christmas tree coaster with yellow baubles on a round wooden table, next to a mug of coffee, pine branches and pine cones",
+      "/images/products/christmas-tree-coaster/peach-lights-table.jpg":
+        "Top view of the peach Christmas tree coaster with yellow baubles on a round wooden table, next to a mug of coffee, pine branches and pine cones",
+      "/images/products/christmas-tree-coaster/silver-gold-table.jpg":
+        "Top view of the yellow Christmas tree coaster with silver and golden baubles on a round wooden table, next to a mug of coffee, pine branches and pine cones",
+      "/images/products/christmas-tree-coaster/red-on-gold-table.jpg":
+        "Top view of the yellow Christmas tree coaster with red baubles on a round wooden table, next to a mug of coffee, pine branches and pine cones",
+      "/images/products/christmas-tree-coaster/cherry-glow-table.jpg":
+        "Top view of the textured yellow Christmas tree coaster with deep red baubles on a round wooden table, next to a mug of coffee, pine branches and pine cones",
+      "/images/products/christmas-tree-coaster/coral-lights.jpg":
+        "Round hand-painted coaster of teal fir branches with glowing yellow baubles on red ribbons against a coral pink sky, on a wooden table",
+      "/images/products/christmas-tree-coaster/peach-lights.jpg":
+        "Round hand-painted coaster of green and blue fir branches with yellow baubles on red ribbons against a soft peach background, on a wooden table",
+      "/images/products/christmas-tree-coaster/silver-gold.jpg":
+        "Round hand-painted coaster of green fir branches with silver and golden baubles on red ribbons against a bright yellow background, on a wooden table",
+      "/images/products/christmas-tree-coaster/red-on-gold.jpg":
+        "Round hand-painted coaster of green fir branches with shiny red baubles against a golden yellow background, on a wooden table",
+      "/images/products/christmas-tree-coaster/cherry-glow.jpg":
+        "Round hand-painted coaster of green fir branches with deep red baubles against a textured yellow background, on a wooden table",
+    },
+    description:
+      "Bring a cozy festive touch to your table with this round Christmas coaster, hand-painted with acrylics: fir branches hung with glowing lights and baubles against a warm, glowing background. A glossy epoxy resin coating protects the painting and makes the colours shine. Choose from six designs, or collect a few for a set. A lovely handmade gift for the holidays. " +
+      uniqueNote,
+    details: [
+      { label: "Artwork", value: "Original, hand-painted (not a print)" },
+      { label: "Medium", value: "Acrylic, sealed with glossy epoxy resin" },
+      { label: "Shape", value: "Round coaster" },
+      { label: "Designs", value: "Sunset Lights, Coral Lights, Peach Lights, Silver & Gold, Red on Gold, Cherry Glow" },
+      { label: "Style", value: "Handmade, festive Christmas art" },
+      { label: "Perfect for", value: "Holiday tables, hostess gifts, Secret Santa, or stocking stuffers" },
+    ],
+  },
+  {
     slug: "festive-christmas-trees-card",
     letterGrams: 15, // TODO: estimate — weigh a real card
     collection: "christmas",
